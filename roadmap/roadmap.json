@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "kind": "master-roadmap",
+  "product": {
+    "id": "jts-tariff-engine",
+    "name": "JTS Tariff Engine",
+    "repository": "Jefferies-Tube-Solutions/jts-tariff-engine"
+  },
+  "governance": {
+    "integration_owner": {
+      "role": "Product owner / existing project integration owner (no OR execution enrollment implied)",
+      "issue": 31
+    },
+    "control_issue": 31,
+    "decision_issue": 31,
+    "principles": [
+      "Product First",
+      "JTS First",
+      "Autonomy First",
+      "Simplicity First",
+      "Proportionate Security",
+      "One Roadmap · One Release Plan · One Integration Owner"
+    ],
+    "execution_policy": {
+      "mode": "sequential",
+      "max_active_workers": 1
+    },
+    "authority_statement": "Planning only. No active release, dispatch, development, merge, CI, deployment or publication authority. Existing repository acceptance and owner controls remain in effect."
+  },
+  "vision": "Verified electricity price retrieval, calculation, storage and publishing for Home Assistant.",
+  "sources": {
+    "governance": "https://github.com/Jefferies-Tube-Solutions/jts-tariff-engine/issues/31",
+    "repository": "https://github.com/Jefferies-Tube-Solutions/jts-tariff-engine",
+    "baseline": "https://github.com/Jefferies-Tube-Solutions/jts-tariff-engine/blob/6d332e0c97eb28772790da41722bd2ae69011e87/README.md",
+    "current_release": "https://github.com/Jefferies-Tube-Solutions/jts-tariff-engine/releases/tag/v1.2.1"
+  },
+  "generations": [
+    {
+      "id": "released-history",
+      "title": "Published release history"
+    },
+    {
+      "id": "planning",
+      "title": "Product planning"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "published-baseline",
+      "generation_id": "released-history",
+      "title": "Published baseline · v1.2.1",
+      "objective": "Historical published release reference; no current installed-version or acceptance assertion.",
+      "scope": [
+        "Existing published GitHub release. No new development scope."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        31
+      ],
+      "source_refs": [
+        "current_release",
+        "governance"
+      ],
+      "version": "v1.2.1"
+    }
+  ],
+  "milestone_order": [
+    "published-baseline"
+  ],
+  "active_release": null,
+  "constraints": [
+    "Do not infer a future release version, actual installation, progress or acceptance from planning data.",
+    "Risk-based targeted validation, evidence reuse and required wider release qualification remain separate. No extra hosted compute or automatic dispatch."
+  ]
+}

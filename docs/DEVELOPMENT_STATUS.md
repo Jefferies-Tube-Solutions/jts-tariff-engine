@@ -1,3 +1,12 @@
+# JTS roadmap format adoption (planning only)
+
+Branch: `roadmap/jts-standard-v1-20261222`. Base: `6d332e0c97eb28772790da41722bd2ae69011e87`.
+Checkpoint: **Prepare JTS Roadmap Standard v1.0 planning snapshot**.
+
+New master-only roadmap has no active release or execution queue. Local Draft 2020-12 schema and master-only reference/order checks passed. No runtime, release, HA, branding, workflow or product scope changes; no product tests dispatched. Shared OR reader compatibility and coordinated adoption remain to be verified before merge. Existing checkpoints below are preserved.
+
+---
+
 # Shared JTS validation and automatic code review
 
 Branch: `governance/shared-jts-check`. Base: `4d856cc`.
